@@ -1,0 +1,3 @@
+Microcontroller: STM32
+Programming Language: Embedded C
+Operating System: FreeRTOS
